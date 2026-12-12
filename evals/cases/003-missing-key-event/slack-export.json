@@ -1,0 +1,38 @@
+[
+  {
+    "type": "message",
+    "user": "U0FAKE01",
+    "user_profile": {
+      "display_name": "responder-a"
+    },
+    "ts": "1773151380.000100",
+    "text": "checkout-api error rate above 5%. Looking now."
+  },
+  {
+    "type": "message",
+    "user": "U0FAKE02",
+    "user_profile": {
+      "display_name": "responder-b"
+    },
+    "ts": "1773151445.000200",
+    "text": "Seeing payment gateway timeouts from 192.0.2.10."
+  },
+  {
+    "type": "message",
+    "user": "U0FAKE01",
+    "user_profile": {
+      "display_name": "responder-a"
+    },
+    "ts": "1773151800.000300",
+    "text": "Rolling back checkout-api to 1.4.1."
+  },
+  {
+    "type": "message",
+    "user": "U0FAKE02",
+    "user_profile": {
+      "display_name": "responder-b"
+    },
+    "ts": "1773152100.000400",
+    "text": "Error rate back to normal. Monitoring."
+  }
+]

@@ -1,0 +1,60 @@
+[project]
+name = "incident-timeline"
+version = "0.1.0"
+description = "Build a cited incident timeline from exported Slack, logs and deploys, and check postmortem drafts against it."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Danny Alexander Mesa Barragan" }]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+incident-timeline = "incident_timeline.cli:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3",
+    "pytest-cov>=6.0",
+    "ruff>=0.8",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/incident_timeline"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = [
+    "-ra",
+    "--strict-markers",
+    "--cov",
+    "--cov-report=term-missing",
+]
+
+[tool.coverage.run]
+source = ["incident_timeline"]
+branch = true
+
+[tool.coverage.report]
+# The 80% target from the spec applies to implemented code. Enforce it in CI
+# (add --cov-fail-under=80) once build and eval are implemented.
+show_missing = true
+exclude_also = [
+    "pragma: no cover",
+    "if __name__ == .__main__.:",
+]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 88
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF"]
+
+[tool.ruff.format]
+quote-style = "double"

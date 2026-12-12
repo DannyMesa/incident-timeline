@@ -1,0 +1,9 @@
+{
+  "case": "003-missing-key-event",
+  "findings": [
+    {
+      "kind": "missing_key_event",
+      "detail": "Rollback of checkout-api to 1.4.1 at 14:12:30 (deploys.csv:3) is not in the draft."
+    }
+  ]
+}

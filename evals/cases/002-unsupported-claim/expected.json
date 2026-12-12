@@ -1,0 +1,10 @@
+{
+  "case": "002-unsupported-claim",
+  "findings": [
+    {
+      "kind": "unsupported_claim",
+      "draft_line": 7,
+      "detail": "No source mentions a database failover at 14:07."
+    }
+  ]
+}

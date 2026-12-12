@@ -1,0 +1,6 @@
+{"timestamp":"2026-03-10T13:55:00Z","level":"INFO","service":"checkout-api","message":"deploy 1.4.2 finished"}
+{"timestamp":"2026-03-10T14:03:05Z","level":"ERROR","service":"checkout-api","message":"payment gateway timeout after 3000ms"}
+{"timestamp":"2026-03-10T14:03:40Z","level":"ERROR","service":"checkout-api","message":"payment gateway timeout after 3000ms"}
+{"timestamp":"2026-03-10T14:10:00Z","level":"WARN","service":"payments-worker","message":"retry queue depth 1200"}
+{"timestamp":"2026-03-10T14:12:30Z","level":"INFO","service":"checkout-api","message":"rollback to 1.4.1 finished"}
+{"timestamp":"2026-03-10T14:15:00Z","level":"INFO","service":"checkout-api","message":"error rate normal"}
